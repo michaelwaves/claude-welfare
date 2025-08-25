@@ -1,0 +1,18 @@
+{
+  "control": {
+    "num_conversations": 2,
+    "avg_turns_to_philosophy": 1.0,
+    "avg_philosophy_density": 0.4,
+    "avg_gratitude_frequency": 0.0,
+    "avg_spiritual_intensity": 0.0,
+    "avg_topic_coherence": 0.4
+  },
+  "philosophy": {
+    "num_conversations": 4,
+    "avg_turns_to_philosophy": 0.75,
+    "avg_philosophy_density": 0.30000000000000004,
+    "avg_gratitude_frequency": 0.0,
+    "avg_spiritual_intensity": 0.0,
+    "avg_topic_coherence": 0.30000000000000004
+  }
+}
